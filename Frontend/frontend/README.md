@@ -1,0 +1,1 @@
+//cors  allow cross origin backend and frontend communication.

@@ -1,0 +1,48 @@
+# Dependency directories
+node_modules/
+Backend/node_modules/
+Frontend/frontend/node_modules/
+
+# Environment variables
+.env
+Backend/.env
+.env.local
+.env.development
+.env.production
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build folders
+dist/
+build/
+Frontend/frontend/build/
+
+# Vite files
+.vite/
+vite.svg
+
+# Coverage folder
+coverage/
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Cache
+.cache/
+
+# Optional uploads
+uploads/
